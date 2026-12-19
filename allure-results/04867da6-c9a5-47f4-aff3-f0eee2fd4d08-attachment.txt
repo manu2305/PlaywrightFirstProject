@@ -1,0 +1,7 @@
+Error checking account page: Error: locator.isVisible: Error: strict mode violation: getByRole('heading', { name: 'My Account' }) resolved to 2 elements:
+    1) <h1>My Account</h1> aka locator('h1')
+    2) <h5>My Account</h5> aka getByRole('contentinfo').getByRole('heading', { name: 'My Account' })
+
+Call log:
+    - checking visibility of getByRole('heading', { name: 'My Account' })
+
